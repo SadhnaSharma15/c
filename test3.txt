@@ -1,0 +1,8 @@
+1.Write a C program to:
+    Declare two integers
+    Take input from the user
+    Print their sum and difference
+2.Write a C program to:
+    Take one float value as input
+    Print the value multiplied by 10
+    

@@ -1,0 +1,5 @@
+1.Write a program to print even numbers from 1 -50.
+2.Write a function to return sum of two numbers.
+3.Using recursive function , write a program to calculate factortial of a number.
+4.Create a structure called "Student" with members name, age, and total marks. Write a C program to input data for two students, display their information.
+5.Write a program to demonstrate the use of pointers by swapping two numbers.

@@ -1,0 +1,7 @@
+// C is a general-purpose programming language created by Dennis Ritchie at the Bell Laboratories in 1972.
+// C is strongly associated with UNIX, as it was developed to write the UNIX operating system.
+// It is one of the most popular programming languages in the world
+// If you know C, you will have no problem learning other popular programming languages such as Java, Python, C++, C#, etc, as the syntax is similar
+// If you know C, you will understand how computer memory works
+// C is very fast, compared to other programming languages, like Java and Python
+// C is very versatile; it can be used in both applications and technologies

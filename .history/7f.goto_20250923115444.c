@@ -1,0 +1,14 @@
+// go to statment
+#include<stdio.h>
+int main(){
+    int age;
+    start1:
+    printf("enter age: ");
+    scanf("%d",&age);
+    if(age<0){
+        goto start1;
+    }
+    else{
+        printf("%d",age);
+    }
+}

@@ -1,0 +1,4 @@
+1.Write a C program to:
+    Declare two integers
+    Take input from the user
+    Print their sum and difference

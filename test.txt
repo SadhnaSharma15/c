@@ -1,0 +1,6 @@
+1.Write a program to calculate the perimeter of rectangle.Take sides,a&b from the user.
+[perimeter of rectangle=2*(a+b)]
+2.Write a program to calculate the area of square.Take side from the user.
+{Area of square =side*side}
+3.Write a program to check if a number is even or not.Take number input from the user.
+4.Take a number from user and print its cube(i.e., n*n*n)
